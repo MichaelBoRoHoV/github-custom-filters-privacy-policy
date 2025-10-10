@@ -5,75 +5,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Privacy Policy - GitHub Custom Filters</title>
     <style>
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
-
       body {
-        font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
-          Roboto, sans-serif;
-        max-width: 1000px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          sans-serif;
+        max-width: 800px;
         margin: 0 auto;
-        padding: 60px 20px;
+        padding: 40px 20px;
         line-height: 1.6;
-        background: #0a0a0a;
-        min-height: 100vh;
-        color: #e5e5e5;
-      }
-
-      .container {
-        background: #111111;
-        border: 1px solid #2a2a2a;
-        border-radius: 8px;
-        padding: 60px;
-        position: relative;
-        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-      }
-
-      .header {
-        text-align: center;
-        margin-bottom: 50px;
-        padding-bottom: 30px;
-        border-bottom: 1px solid #2a2a2a;
+        color: #333;
+        background: #fff;
       }
 
       h1 {
-        color: #ffffff;
-        font-size: 2.8rem;
+        color: #24292f;
+        font-size: 2rem;
         font-weight: 600;
-        margin-bottom: 12px;
-        letter-spacing: -0.02em;
+        margin-bottom: 8px;
+        border-bottom: 2px solid #0969da;
+        padding-bottom: 16px;
       }
 
       .subtitle {
-        color: #888888;
-        font-size: 1.2rem;
-        font-weight: 400;
-        margin-bottom: 0;
-      }
-
-      .version-badge {
-        display: inline-block;
-        background: #1a1a1a;
-        border: 1px solid #333333;
-        color: #888888;
-        padding: 4px 12px;
-        border-radius: 4px;
-        font-size: 0.85rem;
-        margin-top: 16px;
-        font-weight: 500;
+        color: #656d76;
+        font-size: 1.1rem;
+        margin-bottom: 32px;
       }
 
       h2 {
-        color: #ffffff;
-        margin-top: 48px;
-        margin-bottom: 24px;
-        font-size: 1.4rem;
+        color: #24292f;
+        margin-top: 32px;
+        margin-bottom: 16px;
+        font-size: 1.3rem;
         font-weight: 600;
-        letter-spacing: -0.01em;
-        position: relative;
       }
 
       h2:first-of-type {
@@ -81,204 +44,179 @@
       }
 
       p {
-        margin-bottom: 20px;
-        color: #cccccc;
-        font-size: 1rem;
-        line-height: 1.7;
-      }
-
-      ul {
-        margin: 24px 0;
-        padding-left: 0;
-        list-style: none;
-      }
-
-      li {
-        margin: 16px 0;
-        padding-left: 32px;
-        position: relative;
-        color: #cccccc;
-        font-size: 1rem;
+        margin-bottom: 16px;
+        color: #24292f;
+        font-size: 14px;
         line-height: 1.6;
       }
 
-      li::before {
-        content: "•";
-        position: absolute;
-        left: 0;
-        top: 0;
-        color: #666666;
-        font-weight: bold;
-        font-size: 1.2rem;
+      ul {
+        margin: 16px 0;
+        padding-left: 20px;
+      }
+
+      li {
+        margin: 8px 0;
+        color: #24292f;
+        font-size: 14px;
+        line-height: 1.5;
       }
 
       .highlight {
-        background: #1a1a1a;
-        border: 1px solid #2a2a2a;
-        padding: 32px;
+        background: #f6f8fa;
+        border: 1px solid #d0d7de;
+        padding: 20px;
         border-radius: 6px;
-        margin: 32px 0;
-        border-left: 3px solid #4a9eff;
+        margin: 24px 0;
+        border-left: 4px solid #0969da;
       }
 
       .highlight h2 {
         margin-top: 0;
-        color: #4a9eff;
-      }
-
-      .section {
-        margin-bottom: 40px;
-        padding-bottom: 32px;
-        border-bottom: 1px solid #1a1a1a;
-      }
-
-      .section:last-of-type {
-        border-bottom: none;
-        margin-bottom: 0;
-      }
-
-      .contact-section {
-        background: #1a1a1a;
-        border: 1px solid #2a2a2a;
-        padding: 40px;
-        border-radius: 6px;
-        margin-top: 48px;
-        text-align: center;
-      }
-
-      .contact-section h2 {
-        margin-top: 0;
-        color: #ffffff;
+        color: #0969da;
       }
 
       .last-updated {
+        margin-top: 40px;
+        padding-top: 20px;
+        border-top: 1px solid #d0d7de;
+        color: #656d76;
+        font-size: 13px;
         text-align: center;
-        margin-top: 48px;
-        padding-top: 32px;
-        border-top: 1px solid #2a2a2a;
-        color: #666666;
-        font-size: 0.9rem;
-        font-weight: 400;
-      }
-
-      .footer-note {
-        background: #0a0a0a;
-        border: 1px solid #1a1a1a;
-        padding: 24px;
-        border-radius: 6px;
-        margin-top: 32px;
-        text-align: center;
-        color: #888888;
-        font-size: 0.9rem;
       }
 
       @media (max-width: 768px) {
         body {
-          padding: 30px 15px;
-        }
-
-        .container {
-          padding: 40px 30px;
+          padding: 20px 15px;
         }
 
         h1 {
-          font-size: 2.2rem;
+          font-size: 1.6rem;
         }
 
         h2 {
           font-size: 1.2rem;
         }
-
-        .highlight {
-          padding: 24px;
-        }
-
-        .contact-section {
-          padding: 30px 20px;
-        }
-      }
-
-      @media (max-width: 480px) {
-        .container {
-          padding: 30px 20px;
-        }
-
-        h1 {
-          font-size: 1.8rem;
-        }
       }
     </style>
   </head>
   <body>
-    <div class="container">
-      <div class="header">
-        <h1>Privacy Policy</h1>
-        <p class="subtitle">GitHub Custom Filters Extension</p>
-        <div class="version-badge">Version 1.0</div>
-      </div>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">GitHub Custom Filters Extension v2.0</p>
 
-      <div class="highlight">
-        <h2>Data Collection and Usage</h2>
-        <p>
-          This extension does not collect, transmit, or share any personal data
-          with external servers. Your privacy is our priority.
-        </p>
-      </div>
-
-      <div class="section">
-        <h2>Local Storage</h2>
-        <p>
-          The extension uses Chrome's local storage to save your custom filter
-          configurations. This data includes:
-        </p>
-        <ul>
-          <li>Filter names you create (e.g., "My PRs", "Bug Reports")</li>
-          <li>GitHub search queries you save (e.g., "is:pr author:@me")</li>
-        </ul>
-      </div>
-
-      <div class="section">
-        <h2>Data Location</h2>
-        <p>
-          All data is stored locally on your device and is not transmitted to
-          any external servers. If you have Chrome sync enabled, this data may
-          be synchronized across your other Chrome browsers, but it remains
-          under your control.
-        </p>
-      </div>
-
-      <div class="section">
-        <h2>Third-Party Access</h2>
-        <p>
-          No third parties have access to your data. The extension only
-          interacts with GitHub.com to provide the filtering functionality.
-        </p>
-      </div>
-
-      <div class="section">
-        <h2>Data Deletion</h2>
-        <p>You can delete your data at any time by:</p>
-        <ul>
-          <li>Removing individual filters through the extension popup</li>
-          <li>Uninstalling the extension (which removes all stored data)</li>
-        </ul>
-      </div>
-
-      <div class="contact-section">
-        <h2>Contact Information</h2>
-        <p>
-          If you have questions about this privacy policy, please contact the
-          developer through the Chrome Web Store listing.
-        </p>
-      </div>
-
-      <div class="footer-note">
-        This privacy policy is effective as of the date listed below and will
-        remain in effect except with respect to any changes in its provisions in
-        the future.
-      </div>
-
-      <p class="last-updated">Last updated: January 2025</p>
+    <div class="highlight">
+      <h2>Data Collection and Usage</h2>
+      <p>
+        This extension does not collect, transmit, or share any personal data
+        with external servers. Your privacy is our priority. All data is stored
+        locally on your device.
+      </p>
     </div>
+
+    <h2>Information We Store Locally</h2>
+    <p>
+      The extension uses Chrome's local storage to save your preferences and
+      configurations. This data includes:
+    </p>
+    <ul>
+      <li>
+        <strong>Custom Filters:</strong> Filter names and GitHub search queries
+        you create (e.g., "My PRs", "Bug Reports")
+      </li>
+      <li>
+        <strong>Branch Favorites:</strong> Up to 5 branch names per repository
+        that you mark as favorites
+      </li>
+      <li>
+        <strong>Theme Preference:</strong> Your choice between light and dark
+        mode
+      </li>
+      <li>
+        <strong>Default Filters:</strong> Pre-configured filter templates for
+        common GitHub searches
+      </li>
+    </ul>
+
+    <h2>Features and Data Usage</h2>
+    <p>
+      <strong>Custom Filters:</strong> Allows you to create and save custom
+      GitHub search filters for issues and pull requests. Filter names and
+      queries are stored locally.
+    </p>
+
+    <p>
+      <strong>Branch Favorites:</strong> Enables you to mark up to 5 branches as
+      favorites per repository. Branch names are stored locally and organized by
+      repository.
+    </p>
+
+    <p>
+      <strong>Compare Favorites:</strong> Provides quick access to your favorite
+      branches when comparing branches on GitHub. Uses the same branch favorites
+      data.
+    </p>
+
+    <p>
+      <strong>Theme Support:</strong> Remembers your preference for light or
+      dark mode across the extension interface.
+    </p>
+
+    <h2>Data Location and Synchronization</h2>
+    <p>
+      All data is stored locally on your device using Chrome's storage API. If
+      you have Chrome sync enabled, this data may be synchronized across your
+      other Chrome browsers, but it remains under your control and is not
+      transmitted to any external servers.
+    </p>
+
+    <h2>Third-Party Access</h2>
+    <p>
+      No third parties have access to your data. The extension only interacts
+      with GitHub.com to provide the filtering and branch management
+      functionality. We do not share, sell, or transmit your data to any
+      external services.
+    </p>
+
+    <h2>Data Deletion</h2>
+    <p>You can delete your data at any time by:</p>
+    <ul>
+      <li>Removing individual filters through the extension popup</li>
+      <li>
+        Removing branch favorites by clicking the star icon next to branch names
+      </li>
+      <li>
+        Clearing all extension data through Chrome's extension management page
+      </li>
+      <li>Uninstalling the extension (which removes all stored data)</li>
+    </ul>
+
+    <h2>Permissions</h2>
+    <p>The extension requires the following permissions:</p>
+    <ul>
+      <li>
+        <strong>Storage:</strong> To save your custom filters, branch favorites,
+        and theme preferences locally
+      </li>
+      <li>
+        <strong>Active Tab Access:</strong> To inject the filtering interface on
+        GitHub pages
+      </li>
+    </ul>
+
+    <h2>Updates to This Policy</h2>
+    <p>
+      We may update this privacy policy from time to time. Any changes will be
+      reflected in the "Last updated" date below. We encourage you to review
+      this policy periodically.
+    </p>
+
+    <h2>Contact Information</h2>
+    <p>
+      If you have questions about this privacy policy or the extension, please
+      contact the developer through the Chrome Web Store listing or the
+      extension's homepage.
+    </p>
+
+    <p class="last-updated">Last updated: January 2025</p>
   </body>
 </html>
